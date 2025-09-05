@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "newposts",
+  "info": {
+    "singularName": "newpost",
+    "pluralName": "newposts",
+    "displayName": "Newpost"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "blocks",
+      "required": true
+    },
+    "media": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

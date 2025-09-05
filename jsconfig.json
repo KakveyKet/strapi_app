@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "target": "ES2021",
+    "checkJs": true,
+    "allowJs": true,
+    "jsx": "react"
+  }
+}
